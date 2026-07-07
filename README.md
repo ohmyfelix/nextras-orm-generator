@@ -71,6 +71,12 @@ $factory->create()->generate();
 
 You can also see example in our playground at [contributte/playground](https://github.com/contributte/playground/tree/master/nextras-orm-generator).
 
+To try the bundled SQLite example locally, run:
+
+```bash
+php examples/together.php
+```
+
 ## Configuration
 
 This tool is highly configurable. Take a look at [configuration classes](src/Config) for list of all available options.
@@ -79,7 +85,7 @@ This tool is highly configurable. Take a look at [configuration classes](src/Con
 
 See [how to contribute](https://contributte.org/contributing.html) to this package.
 
-This package is currently maintaining by these authors.
+This package is currently maintained by these authors.
 
 <a href="https://github.com/f3l1x">
   <img width="80" height="80" src="https://avatars2.githubusercontent.com/u/538058?v=3&s=80">
